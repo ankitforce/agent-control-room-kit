@@ -1,0 +1,27 @@
+{
+  "name": "Agent Control Room Kit",
+  "canonical_article_url": "https://ankitkumar3514.substack.com/p/the-agent-control-room",
+  "public_repo_url": "https://github.com/ankitforce/agent-control-room-kit",
+  "read_order": [
+    "README.md",
+    "docs/control-room-model.md",
+    "checklists/agent-flight-rules.md",
+    "checklists/workspace-permissions.md",
+    "templates/agent-run-ledger.md",
+    "templates/escalation-policy.md"
+  ],
+  "allowed_agent_tasks": [
+    "draft flight rules",
+    "create a run ledger",
+    "review workspace permissions",
+    "identify escalation gaps"
+  ],
+  "excluded_data": [
+    "secrets",
+    "tokens",
+    "cookies",
+    "private logs",
+    "customer data",
+    "production credentials"
+  ]
+}
